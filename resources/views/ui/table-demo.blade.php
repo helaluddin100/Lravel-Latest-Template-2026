@@ -45,6 +45,11 @@
             display: block;
             width: 100% !important;
         }
+        /* Select2 ডিফল্ট max-height ~200px — এখানে অল্প অপশন, পুরো লিস্ট দেখাও, স্ক্রলবার ছাড়া */
+        .select2-container--default .select2-results__options {
+            max-height: none !important;
+            overflow-y: visible !important;
+        }
     </style>
 
     <div class="w-full max-w-none">
