@@ -1,5 +1,6 @@
 import { defineConfig } from 'vite';
 import laravel from 'laravel-vite-plugin';
+import { fileURLToPath, URL } from 'node:url';
 
 export default defineConfig({
     plugins: [
@@ -12,4 +13,17 @@ export default defineConfig({
             refresh: true,
         }),
     ],
+    resolve: {
+        alias: {
+            alpinejs: fileURLToPath(new URL('./node_modules/alpinejs/dist/module.esm.js', import.meta.url)),
+        },
+    },
+    optimizeDeps: {
+        include: ['alpinejs'],
+    },
+    server: {
+        hmr: {
+            host: 'localhost',
+        },
+    },
 });
