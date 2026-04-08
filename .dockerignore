@@ -1,0 +1,11 @@
+.git
+.gitignore
+node_modules
+vendor
+.env.backup
+*.md
+.DS_Store
+storage/logs/*
+bootstrap/cache/*
+!bootstrap/cache/.gitkeep
+!storage/logs/.gitkeep
